@@ -1,6 +1,6 @@
 cask "metadata" do
-  version "1.2"
-  sha256 "a4c3f4d42d049248989c8e1574267f45f39779d9261bdaa11c3a74af60ab76ee"
+  version "1.3"
+  sha256 "56f8315c7a62adb40a873ee97804c8ba108fe0143d6bdc3c5a6f7d816470899b"
 
   url "https://meta.reidgao.com/releases/Metadata-#{version}.dmg"
   name "Metadata"

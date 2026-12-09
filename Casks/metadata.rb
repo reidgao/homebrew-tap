@@ -14,15 +14,9 @@ cask "metadata" do
     end
   end
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Metadata.app"
-
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Metadata.app"],
-                   must_succeed: false
-  end
 
   zap trash: [
     "~/Library/Application Support/Metadata",
